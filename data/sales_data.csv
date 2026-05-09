@@ -1,0 +1,11 @@
+OrderId,CustomerName,Region,Product,Category,Quantity,Price,OrderDate
+1,Kashif,North,Laptop,Electronics,1,50000,2025-01-10
+2,Rahul,South,Phone,Electronics,2,20000,2025-02-15
+3,Amit,West,Shoes,Fashion,3,3000,2025-03-20
+4,Sara,East,Watch,Fashion,2,5000,2025-04-18
+5,John,North,Phone,Electronics,1,22000,2025-05-12
+6,Ali,South,Laptop,Electronics,1,60000,2025-06-02
+7,Neha,West,Shoes,Fashion,4,2500,2025-07-19
+8,Ravi,East,Watch,Fashion,2,6500,2025-08-25
+9,Meena,North,Phone,Electronics,2,21000,2025-09-14
+10,Aryan,South,Laptop,Electronics,1,58000,2025-10-05
